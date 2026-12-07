@@ -44,7 +44,7 @@ Here is a picture of the schematic I made. It consists of:
 - A USB-C port (bottom left) for the device to plug into the computer 
 - A STM32F411CEU6 like my breadboard circuit (middle-left, large rectangle), the "brain" of the keypad 
 - Three DRV5055 HE sensors from TI (Right), to place the switches + keycaps on 
-- A crystal oscillator (Bottom), necessary to time the MCU's actions 
+- A crystal oscillator (Bottom), necessary since the USB requires an accurate clock
 - A 5 to 3.3V voltage regulator next to the USB port 
 - Various resistors and capacitors. Most are there as decoupling caps, keeping voltages steady.  
 The exceptions are C14 and C15, which are the crystal oscillator's load capacitors.
