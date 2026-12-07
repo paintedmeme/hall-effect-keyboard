@@ -20,7 +20,7 @@ This project is about building a hall effect (HE) keyboard from scratch, consist
 
 This project is inspired by Optimum Tech's custom 22g mouse, which you can find [here](https://www.youtube.com/watch?v=712C0VWQp_Q). 
 He makes very high quality tech - related content. (Picture below for reference)
-![[images/optimum-mouse.png]]
+<p align="center"><img src="images/optimum-mouse.png" width="500"><br><em>Optimum Tech's custom 22 g mouse (image: Optimum Tech)</em></p>
 
 So what is "Hall-effect"?
 
@@ -31,11 +31,10 @@ A keyboard switch is a small object containing a plunger + plastic stem (for key
   <em>Wooting's Lekker Tikken Medium HE switch (image: Wooting)</em>
 </p>  
 <p align="center">
-
-
   <img src="images/lekker-exploded.png" width="400"><br>
   <em>Expanded view of the switch: top housing, stem + plunger, spring and bottom housing (image: Wooting)</em>
 </p>
+
 Conventional mechanical switches activate (i.e. when a keypress is registered) when the plastic plunger travels below a certain point in the switch, sending a signal to the PCB to activate the key. This point is usually around 1-2mm from the top of the switch, and only allows these switches to be in "on" and "off" modes, since the activation distance (called "actuation point" in keyboard terms) is preset. 
 So for example, the cherry MX SPEED switches (Used on the Corsair K70 TKL, one of my former keyboards), have an actuation point of 1.2mm. So if you press the switch down more than 1.2mm from the top, it will activate anywhere below that, and not activate anywhere above that region. 
 
@@ -55,21 +54,24 @@ An inspiration is the below, the Sayodevice O3C, a 3 key keypad commonly used to
 Here is the first breadboard prototype. This was theoretically how the circuit on the PCB should work
 Please ignore the worst soldering job ever I promise I have improved
 <p align="center"><img src="images/breadboard.jpg" width="500"><br><em>First breadboard prototype</em></p>
-https://github.com/user-attachments/assets/15ff7e15-0c35-45d3-a800-f7663a925417
+
+https://github.com/user-attachments/assets/7a5eb299-4312-4f18-b00a-a1b7795fc2da
+
 It consists of three hall effect sensors (black things with three legs, right), connected to the STM32 (left). The picture as shown only has one connected as this prototype was only used to play around with the sensor / HE switch and try to output a signal at all 
 
 
 
 
 Here is a picture of the schematic I made. It consists of:
--A USB-C port (bottom left) for the device to plug into the computer
--A STM32F411 black pill like my breadboard circuit (middle-left, large rectangle), the "brain" of the keypad
--Three DRV5055 HE sensors from TI (Right), to place the switches + keycaps on
--A crystal oscillator (Bottom), necessary to time the MCU's actions
--A 5 to 3.3V voltage regulator next to the USB port
--Various resistors and capacitors. Most are there as decoupling caps, keeping voltages steady. 
+
+- A USB-C port (bottom left) for the device to plug into the computer 
+- A STM32F411 black pill like my breadboard circuit (middle-left, large rectangle), the "brain" of the keypad 
+- Three DRV5055 HE sensors from TI (Right), to place the switches + keycaps on 
+- A crystal oscillator (Bottom), necessary to time the MCU's actions 
+- A 5 to 3.3V voltage regulator next to the USB port 
+- Various resistors and capacitors. Most are there as decoupling caps, keeping voltages steady.  
 The exception is C14 and C15, which are the crystal oscillator's load capacitors.
 <p align="center"><img src="images/schematic.png" width="700"><br><em>Schematic</em></p>
 
-Here is a picture of the PCB layout
+Here is a picture of the PCB layout.
 <p align="center"><img src="images/pcb-layout.png" width="700"><br><em>PCB layout</em></p>
