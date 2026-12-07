@@ -17,7 +17,8 @@ Welcome to my keyboard project! Thank you for visiting and taking the time to vi
 This project is about building a hall effect (HE) keyboard from scratch, consisting of a PCB, firmware, software, and case. Switches and keycaps are not included since I am essentially playing the role of a keyboard manufacturer and thereby making my product hot-swappable with most switches and keycaps on the market, like most keyboards are. 
 
 This project is inspired by Optimum Tech's custom 22g mouse, which you can find [here](https://www.youtube.com/watch?v=712C0VWQp_Q). 
-He makes very high quality tech - related content. (Picture below for reference)![[Pasted image 20261207104154.png]]
+He makes very high quality tech - related content. (Picture below for reference)
+![[images/optimum-mouse.png]]
 
 So what is "Hall-effect"?
 
@@ -51,9 +52,6 @@ Please ignore the worst soldering job ever I promise I have improved
 It consists of three hall effect sensors (black things with three legs, right), connected to the STM32 (left). The picture as shown only has one connected as this prototype was only used to play around with the sensor / HE switch and try to output a signal at all 
 ![[IMG_3909.mov]]
 
-
-
-
 Here is a picture of the schematic I made. It consists of:
 -A USB-C port (bottom left) for the device to plug into the computer
 -A STM32F411 black pill like my breadboard circuit (middle-left, large rectangle), the "brain" of the keypad
@@ -62,7 +60,6 @@ Here is a picture of the schematic I made. It consists of:
 -A 5 to 3.3V voltage regulator next to the USB port
 -Various resistors and capacitors. Most are there as decoupling caps, keeping voltages steady. 
 The exception is C14 and C15, which are the crystal oscillator's load capacitors.
-
-![[Pasted image 20261207113308.png]]
+![[images/schematic.png]]
 Here is a picture of the PCB layout
-![[Pasted image 20261207120311.png]]
+![[images/pcb-layout.png]]
