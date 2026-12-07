@@ -16,6 +16,8 @@ Welcome to my keyboard project! Thank you for visiting and taking the time to vi
 
 This project is about building a hall effect (HE) keyboard from scratch, consisting of a PCB, firmware, software, and case. Switches and keycaps are not included since I am essentially playing the role of a keyboard manufacturer and thereby making my product hot-swappable with most switches and keycaps on the market, like most keyboards are. 
 
+
+
 This project is inspired by Optimum Tech's custom 22g mouse, which you can find [here](https://www.youtube.com/watch?v=712C0VWQp_Q). 
 He makes very high quality tech - related content. (Picture below for reference)
 ![[images/optimum-mouse.png]]
@@ -45,10 +47,13 @@ History lesson over! Now onto the board.
 As this was my first time designing a PCB, I decided to go with a smaller, cheaper keypad first to explore the software and learn the basics of PCB design before scaling it up to a full board, which is much more expensive to fix mistakes on.
 Most of my knowledge and learning came from Youtube tutorials, with help from Claude to verify and gather information quickly. 
 An inspiration is the below, the Sayodevice O3C, a 3 key keypad commonly used to play games like OSU and Geometry Dash.
-![[Pasted image 20261207112814.png|844]]
+<p align="center"><img src="images/sayodevice-o3c.png" width="500"><br><em>Sayodevice O3C 3-key keypad</em></p>
+
+
 Here is the first breadboard prototype. This was theoretically how the circuit on the PCB should work
 Please ignore the worst soldering job ever I promise I have improved
-![[IMG_4106.jpg]]
+<p align="center"><img src="images/breadboard.jpg" width="500"><br><em>First breadboard prototype</em></p>
+
 It consists of three hall effect sensors (black things with three legs, right), connected to the STM32 (left). The picture as shown only has one connected as this prototype was only used to play around with the sensor / HE switch and try to output a signal at all 
 ![[IMG_3909.mov]]
 
@@ -60,6 +65,7 @@ Here is a picture of the schematic I made. It consists of:
 -A 5 to 3.3V voltage regulator next to the USB port
 -Various resistors and capacitors. Most are there as decoupling caps, keeping voltages steady. 
 The exception is C14 and C15, which are the crystal oscillator's load capacitors.
-![[images/schematic.png]]
+<p align="center"><img src="images/schematic.png" width="700"><br><em>Schematic</em></p>
+
 Here is a picture of the PCB layout
-![[images/pcb-layout.png]]
+<p align="center"><img src="images/pcb-layout.png" width="700"><br><em>PCB layout</em></p>
