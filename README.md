@@ -33,8 +33,6 @@ A keyboard switch is a small object containing a plunger + plastic stem (for key
 <p align="center">
 
 
-
-
   <img src="images/lekker-exploded.png" width="400"><br>
   <em>Expanded view of the switch: top housing, stem + plunger, spring and bottom housing (image: Wooting)</em>
 </p>
