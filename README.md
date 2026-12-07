@@ -42,7 +42,7 @@ It consists of three hall effect sensors (black things with three legs, right), 
 Here is a picture of the schematic I made. It consists of:
 
 - A USB-C port (bottom left) for the device to plug into the computer 
-- A STM32F411 black pill like my breadboard circuit (middle-left, large rectangle), the "brain" of the keypad 
+- A STM32F411CEU6 like my breadboard circuit (middle-left, large rectangle), the "brain" of the keypad 
 - Three DRV5055 HE sensors from TI (Right), to place the switches + keycaps on 
 - A crystal oscillator (Bottom), necessary to time the MCU's actions 
 - A 5 to 3.3V voltage regulator next to the USB port 
