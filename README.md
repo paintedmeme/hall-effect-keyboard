@@ -47,7 +47,7 @@ Here is a picture of the schematic I made. It consists of:
 - A crystal oscillator (Bottom), necessary to time the MCU's actions 
 - A 5 to 3.3V voltage regulator next to the USB port 
 - Various resistors and capacitors. Most are there as decoupling caps, keeping voltages steady.  
-The exception is C14 and C15, which are the crystal oscillator's load capacitors.
+The exceptions are C14 and C15, which are the crystal oscillator's load capacitors.
 <p align="center"><img src="images/schematic.png" width="700"><br><em>Schematic</em></p>
 
 Here is a picture of the PCB layout.
