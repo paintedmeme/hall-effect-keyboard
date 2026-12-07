@@ -31,6 +31,10 @@ A keyboard switch is a small object containing a plunger + plastic stem (for key
   <em>Wooting's Lekker Tikken Medium HE switch (image: Wooting)</em>
 </p>  
 <p align="center">
+
+
+
+
   <img src="images/lekker-exploded.png" width="400"><br>
   <em>Expanded view of the switch: top housing, stem + plunger, spring and bottom housing (image: Wooting)</em>
 </p>
@@ -53,9 +57,11 @@ An inspiration is the below, the Sayodevice O3C, a 3 key keypad commonly used to
 Here is the first breadboard prototype. This was theoretically how the circuit on the PCB should work
 Please ignore the worst soldering job ever I promise I have improved
 <p align="center"><img src="images/breadboard.jpg" width="500"><br><em>First breadboard prototype</em></p>
-
+https://github.com/user-attachments/assets/15ff7e15-0c35-45d3-a800-f7663a925417
 It consists of three hall effect sensors (black things with three legs, right), connected to the STM32 (left). The picture as shown only has one connected as this prototype was only used to play around with the sensor / HE switch and try to output a signal at all 
-![[IMG_3909.mov]]
+
+
+
 
 Here is a picture of the schematic I made. It consists of:
 -A USB-C port (bottom left) for the device to plug into the computer
