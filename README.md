@@ -2,7 +2,11 @@
 
 A hall-effect keyboard I'm building from scratch (PCB, firmware, software and case), starting with a 3-key test keypad built around an STM32F411 and TI DRV5055 sensors.
 
-**Status:** Breadboard prototype working · 3-key test PCB designed · full keyboard planned
+**Progress Update 12/07/2026**
+- Breadboard prototype working and signal successfully read from serial plotter
+- PCB ordered, expected arrival mid December
+- Currently figuring out case + firmware
+- Will do software last
 
 <p align="center">
   <img src="images/breadboard.jpg" width="500"><br>
